@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aliza Trader | Quotex Official Hub</title>
+    <link rel="preload" as="image" href="https://www.image2url.com/r2/default/images/1797618795037-b39234a6-5e3b-4b13-99dd-17702c27e702.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1480671887377648');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1480671887377648&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background: radial-gradient(circle at top right, #d1fae5 0%, #f0fdf4 45%, #ecfeff 100%);
+            color: #064e3b;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 14px;
+        }
+
+        .wrapper {
+            max-width: 420px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 26px;
+            overflow: hidden;
+            border: 1px solid rgba(16, 185, 129, 0.22);
+            box-shadow: 0 22px 55px rgba(6, 78, 59, 0.14);
+        }
+
+        /* Top Emerald Banner */
+        .hero-banner {
+            background: linear-gradient(135deg, #064e3b 0%, #047857 60%, #0f766e 100%);
+            padding: 20px 20px 58px;
+            text-align: center;
+            position: relative;
+        }
+
+        .status-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #ecfdf5;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            padding: 6px 14px;
+            border-radius: 999px;
+            backdrop-filter: blur(6px);
+        }
+
+        .pulse-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #34d399;
+            box-shadow: 0 0 10px #34d399;
+            animation: blinkDot 1.4s infinite;
+        }
+
+        @keyframes blinkDot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.35; transform: scale(0.8); }
+        }
+
+        /* Overlapping Logo */
+        .body-area {
+            padding: 0 22px 22px;
+            text-align: center;
+            margin-top: -46px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .avatar-frame {
+            width: 98px;
+            height: 98px;
+            margin: 0 auto 12px;
+            border-radius: 24px;
+            padding: 4px;
+            background: #ffffff;
+            box-shadow: 0 12px 26px rgba(6, 78, 59, 0.22);
+        }
+
+        .avatar-frame img {
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            object-fit: cover;
+            display: block;
+            background: #064e3b;
+        }
+
+        .channel-name {
+            font-size: 27px;
+            font-weight: 800;
+            color: #0f172a;
+            letter-spacing: -0.4px;
+            margin-bottom: 4px;
+        }
+
+        .channel-name span {
+            color: #059669;
+        }
+
+        .channel-sub {
+            font-size: 13.5px;
+            color: #64748b;
+            font-weight: 500;
+            margin-bottom: 18px;
+        }
+
+        /* Primary CTA Button */
+        .cta-btn {
+            width: 100%;
+            padding: 16px 18px;
+            border: none;
+            border-radius: 15px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: #ffffff;
+            font-size: 15.5px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            cursor: pointer;
+            box-shadow: 0 12px 26px rgba(16, 185, 129, 0.36);
+            transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
+            margin-bottom: 20px;
+        }
+
+        .cta-btn:hover {
+            box-shadow: 0 15px 32px rgba(5, 150, 105, 0.45);
+        }
+
+        .cta-btn:active {
+            transform: scale(0.97);
+        }
+
+        .cta-btn:disabled {
+            opacity: 0.78;
+            cursor: wait;
+        }
+
+        .cta-btn svg {
+            width: 21px;
+            height: 21px;
+            fill: #ffffff;
+            flex-shrink: 0;
+        }
+
+        /* Feature Stack */
+        .perk-list {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            margin-bottom: 18px;
+            text-align: left;
+        }
+
+        .perk-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 11px 14px;
+            border-radius: 13px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 3.5px solid #10b981;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        .perk-icon {
+            width: 22px;
+            height: 22px;
+            border-radius: 8px;
+            background: #d1fae5;
+            color: #047857;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        .disclaimer {
+            font-size: 10px;
+            color: #64748b;
+            line-height: 1.5;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="hero-banner">
+            <div class="status-chip">
+                <span class="pulse-dot"></span>
+                Quotex Live Signals
+            </div>
+        </div>
+
+        <div class="body-area">
+            <div class="avatar-frame">
+                <img src="https://www.image2url.com/r2/default/images/1797618795037-b39234a6-5e3b-4b13-99dd-17702c27e702.jpg" alt="Aliza Trader" fetchpriority="high">
+            </div>
+
+            <h1 class="channel-name">Aliza <span>Trader</span></h1>
+            <p class="channel-sub">Official Quotex Trading Community</p>
+
+            <button id="join-btn" class="cta-btn" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                <span id="btn-text">Join Free Telegram Channel</span>
+            </button>
+
+            <div class="perk-list">
+                <div class="perk-row">
+                    <div class="perk-icon">✓</div>
+                    <div>Daily Quotex Sureshot Signals</div>
+                </div>
+                <div class="perk-row">
+                    <div class="perk-icon">✓</div>
+                    <div>Live Quotex OTC &amp; Real Market Sessions</div>
+                </div>
+                <div class="perk-row">
+                    <div class="perk-icon">✓</div>
+                    <div>VIP Compounding &amp; Strategy Guide</div>
+                </div>
+                <div class="perk-row">
+                    <div class="perk-icon">✓</div>
+                    <div>Dedicated Loss Recovery Sessions</div>
+                </div>
+            </div>
+
+            <div class="disclaimer">
+                <p><strong>Disclaimer:</strong> This website is not a part of Facebook or Meta Platforms, Inc. Not endorsed by Meta in any way.</p>
+                <p style="margin-top: 4px;">Trading Quotex and binary options involves financial risk. Educational &amp; community purpose only.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const CHANNEL_URL = 'https://t.me/+lXmA_YG22rI0MDll';
+            const btn = document.getElementById('join-btn');
+            const btnText = document.getElementById('btn-text');
+            let clicked = false;
+
+            btn.addEventListener('click', function () {
+                if (clicked) return;
+                clicked = true;
+                btn.disabled = true;
+                btnText.textContent = 'Opening Telegram...';
+
+                if (typeof window.fbq === 'function') {
+                    window.fbq('track', 'Subscribe');
+                }
+
+                setTimeout(function () {
+                    window.location.href = CHANNEL_URL;
+                }, 300);
+            });
+        })();
+    </script>
+
+</body>
+</html>
