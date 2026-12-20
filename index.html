@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Aliza Trader | Quotex Official Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="image" href="https://www.image2url.com/r2/default/images/1797618795037-b39234a6-5e3b-4b13-99dd-17702c27e702.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
@@ -17,11 +19,11 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1682547053250925');
+    fbq('init', '1480671887377648');
     fbq('track', 'PageView');
     </script>
     <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1682547053250925&ev=PageView&noscript=1"
+    src="https://www.facebook.com/tr?id=1480671887377648&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
 
@@ -38,6 +40,7 @@
         body {
             background: radial-gradient(circle at top right, #d1fae5 0%, #f0fdf4 45%, #ecfeff 100%);
             color: #064e3b;
+            min-height: 100vh;
             min-height: 100dvh;
             display: flex;
             align-items: center;
@@ -55,7 +58,6 @@
             box-shadow: 0 22px 55px rgba(6, 78, 59, 0.14);
         }
 
-        /* Top Emerald Banner */
         .hero-banner {
             background: linear-gradient(135deg, #064e3b 0%, #047857 60%, #0f766e 100%);
             padding: 20px 20px 58px;
@@ -76,6 +78,7 @@
             text-transform: uppercase;
             padding: 6px 14px;
             border-radius: 999px;
+            -webkit-backdrop-filter: blur(6px);
             backdrop-filter: blur(6px);
         }
 
@@ -93,7 +96,6 @@
             50% { opacity: 0.35; transform: scale(0.8); }
         }
 
-        /* Overlapping Logo */
         .body-area {
             padding: 0 22px 22px;
             text-align: center;
@@ -140,7 +142,6 @@
             margin-bottom: 18px;
         }
 
-        /* Primary CTA Button */
         .cta-btn {
             width: 100%;
             padding: 16px 18px;
@@ -182,7 +183,6 @@
             flex-shrink: 0;
         }
 
-        /* Feature Stack */
         .perk-list {
             display: flex;
             flex-direction: column;
@@ -282,21 +282,37 @@
             const CHANNEL_URL = 'https://t.me/+lXmA_YG22rI0MDll';
             const btn = document.getElementById('join-btn');
             const btnText = document.getElementById('btn-text');
-            let clicked = false;
+            let pixelFired = false;
+            let isRedirecting = false;
+
+            function resetButton() {
+                isRedirecting = false;
+                btn.disabled = false;
+                btnText.textContent = 'Join Free Telegram Channel';
+            }
+
+            // Back button se wapas aane par button freeze hone se bachata hai
+            window.addEventListener('pageshow', resetButton);
 
             btn.addEventListener('click', function () {
-                if (clicked) return;
-                clicked = true;
+                if (isRedirecting) return;
+                isRedirecting = true;
                 btn.disabled = true;
                 btnText.textContent = 'Opening Telegram...';
 
-                if (typeof window.fbq === 'function') {
-                    window.fbq('track', 'Subscribe');
+                if (!pixelFired) {
+                    pixelFired = true;
+                    if (typeof window.fbq === 'function') {
+                        window.fbq('track', 'Subscribe');
+                    }
                 }
 
                 setTimeout(function () {
                     window.location.href = CHANNEL_URL;
-                }, 300);
+                }, 350);
+
+                // Agar user app-open popup cancel kar de toh 2.5 sec me button wapas ready ho jaye
+                setTimeout(resetButton, 2500);
             });
         })();
     </script>
